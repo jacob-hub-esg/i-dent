@@ -201,17 +201,14 @@ body {
 .hero__media .week { position: relative; z-index: var(--z-raised); width: min(100%, 560px); margin: -140px 0 0 calc(var(--space-xl) * -1); }
 .footer a { color: var(--color-paper); }
 
-.strip { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 3fr); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); padding-bottom: var(--section-gap-s); }
-.strip .photo { aspect-ratio: auto; }
-.strip__a { grid-row: span 2; min-height: 560px; }
-.strip__b, .strip__c { min-height: 264px; }
 
 @media (max-width: 60rem) {
   .hero__media .week { margin: -80px var(--space-md) 0; width: auto; }
-  .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto; }
-  .strip .strip__a { grid-column: span 2; grid-row: auto; min-height: 0; aspect-ratio: 4 / 3; }
-  .strip .strip__b, .strip .strip__c { min-height: 0; aspect-ratio: 1; }
 }
 @media (max-width: 40rem) {
   .hero__media .week { margin: -48px var(--space-xs) 0; }
 }
+
+/* ---------- A photograph per service ---------- */
+.services__list li { padding-top: var(--space-xl); }
+.service__photo { aspect-ratio: 4 / 3; margin-bottom: var(--space-xs); }
