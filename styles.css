@@ -50,7 +50,8 @@ body {
 .wordmark { display: flex; align-items: baseline; gap: var(--space-xs); font: 700 var(--text-xl)/1 var(--font-display); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; }
 .wordmark { align-items: center; }
 .wordmark__logo { width: 44px; height: 44px; border-radius: 50%; margin-right: var(--space-2xs); }
-.wordmark__sub { font: 500 var(--text-sm)/1 var(--font-body); letter-spacing: 0; color: var(--color-muted); }
+.wordmark__text { display: grid; gap: 3px; }
+.wordmark__sub { font: 500 var(--text-xs)/1.1 var(--font-body); letter-spacing: 0; color: var(--color-muted); }
 .wordmark:focus-visible, .nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; border-radius: 4px; }
 .nav__links { display: flex; gap: var(--space-lg); margin: 0 0 0 var(--space-lg); padding: 0; list-style: none; }
 .nav__links a { color: var(--color-ink-2); font-size: var(--text-sm); text-decoration: none; }
@@ -174,7 +175,10 @@ body {
   .team__name { margin-top: 0; }
 }
 @media (max-width: 40rem) {
-  .wordmark__sub { display: none; }
+  .wordmark { font-size: var(--text-lg); }
+  .wordmark__logo { width: 38px; height: 38px; }
+  .wordmark__sub { font-size: 0.6875rem; white-space: nowrap; }
+  .nav__row { gap: var(--space-sm); }
   .services__list, .visit__grid { grid-template-columns: minmax(0, 1fr); }
   .week { padding: var(--space-sm); }
   .week__days { gap: var(--space-2xs); }
